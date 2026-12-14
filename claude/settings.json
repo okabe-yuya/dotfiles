@@ -17,9 +17,7 @@
       "Bash(git diff)",
       "Bash(git switch)"
     ],
-    "ask": [
-      "Bash(git push:*)"
-    ],
+    "ask": [],
     "defaultMode": "bypassPermissions"
   },
   "hooks": {
@@ -67,9 +65,18 @@
     "code-review@claude-plugins-official": true,
     "playwright@claude-plugins-official": true,
     "commit-commands@claude-plugins-official": true,
-    "kotlin-lsp@claude-plugins-official": false
+    "kotlin-lsp@claude-plugins-official": false,
+    "yomiyasu@yomiyasu": true
+  },
+  "extraKnownMarketplaces": {
+    "yomiyasu": {
+      "source": {
+        "source": "github",
+        "repo": "nanaism/yomiyasu"
+      }
+    }
   },
   "skipDangerousModePermissionPrompt": true,
-  "agentPushNotifEnabled": true,
-  "inputNeededNotifEnabled": true
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true
 }
